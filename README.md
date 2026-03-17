@@ -47,8 +47,7 @@ Nhập thông tin → Fill Word → Xuất PDF → Ghép PDF → Hoàn tất
 ### 1. Clone project
 
 ```bash
-git clone https://github.com/your-username/vtd-smarthome-contract.git
-cd vtd-smarthome-contract
+git clone https://github.com/nguyenngoctu30/hop_dong.git
 ```
 
 ### 2. Cài thư viện
